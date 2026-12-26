@@ -3,7 +3,7 @@ import { Check, Circle, X } from 'lucide-react';
 import type { CharacterCard } from '@/platform/stores/characterStore';
 import type { PlayerStone } from './gomokuStore';
 
-const FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+const FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 export function NewGameSheet({
   open,

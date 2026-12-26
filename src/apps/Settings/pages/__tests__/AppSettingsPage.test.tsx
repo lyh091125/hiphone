@@ -259,7 +259,7 @@ describe('AppSettingsPage', () => {
 
     const row = await screen.findByTestId('app-settings-row-safari');
     const icon = row.querySelector('img');
-    expect(icon).toHaveAttribute('src', '/resource/icons/ios-system/safari.jpg');
+    expect(icon).toHaveAttribute('src', '/hiphone/resource/icons/ios-system/safari.jpg');
 
     act(() => {
       useAppProfileStore.getState().setIcon('safari', {
@@ -475,7 +475,7 @@ describe('AppSettingsPage', () => {
 
       set src(value: string) {
         this.source = value;
-        if (value.includes('/resource/icons/ios-system/safari.jpg')) {
+        if (value.includes('/hiphone/resource/icons/ios-system/safari.jpg')) {
           initialImage = this;
           return;
         }

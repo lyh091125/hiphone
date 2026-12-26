@@ -9,7 +9,7 @@ describe('SceneHero', () => {
         character={{
           id: 'char-preview',
           name: '史塔克',
-          avatar: '/resource/avatars/preset-01.jpg',
+          avatar: '/hiphone/resource/avatars/preset-01.jpg',
           description: '',
           personality: '',
           scenario: '',

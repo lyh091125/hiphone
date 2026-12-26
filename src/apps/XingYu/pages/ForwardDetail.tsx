@@ -9,7 +9,7 @@ import { useCharacterStore } from '@/platform/stores/characterStore';
 import { Avatar } from '../components/Avatar';
 import { T } from '../theme';
 
-const CHAR_FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+const CHAR_FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 export function ForwardDetail() {
   const view = useXYNav((s) => s.forwardCardView);

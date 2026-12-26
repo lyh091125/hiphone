@@ -75,7 +75,7 @@ export function CharacterPicker({
                   }}
                 />
                 <img
-                  src={character.avatar || '/resource/avatars/preset-01.jpg'}
+                  src={character.avatar || '/hiphone/resource/avatars/preset-01.jpg'}
                   alt=""
                   className="relative h-12 w-12 rounded-full object-cover"
                   style={{

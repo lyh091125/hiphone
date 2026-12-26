@@ -403,7 +403,7 @@ export function PresenceApp() {
                     </h1>
                     <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/18">
                       <img
-                        src={selectedCharacter?.avatar || '/resource/avatars/preset-01.jpg'}
+                        src={selectedCharacter?.avatar || '/hiphone/resource/avatars/preset-01.jpg'}
                         alt=""
                         className="h-8 w-8 rounded-full object-cover"
                         style={{ boxShadow: '0 0 0 1.5px rgba(255,255,255,0.68)' }}

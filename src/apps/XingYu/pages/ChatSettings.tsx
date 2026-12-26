@@ -10,7 +10,7 @@ import { T, springs } from '../theme';
 import { GroupSettings } from '../components/GroupSettings';
 import { Toggle } from '@/system';
 
-const CHAR_FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+const CHAR_FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 export function ChatSettings() {
   const activeChatId = useXYNav((s) => s.activeChatId);

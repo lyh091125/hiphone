@@ -820,7 +820,7 @@ export const useXYData = create<XingYuDataState>()(
         nickname: '小星星',
         bio: '',
         accentColor: '#007AFF',
-        avatarUrl: '/resource/avatars/cute.png',
+        avatarUrl: '/hiphone/resource/avatars/cute.png',
         coverUrl: '',
       },
 

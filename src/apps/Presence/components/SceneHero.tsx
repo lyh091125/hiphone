@@ -80,7 +80,7 @@ export function SceneHero({
           </div>
           <div className="relative flex items-center gap-3 pr-20">
             <img
-              src={character?.avatar || '/resource/avatars/preset-01.jpg'}
+              src={character?.avatar || '/hiphone/resource/avatars/preset-01.jpg'}
               alt=""
               className="h-12 w-12 rounded-full object-cover"
               style={{ boxShadow: '0 0 0 1.5px rgba(255,255,255,0.68)' }}
@@ -143,7 +143,7 @@ export function SceneHero({
           }}
         >
           <img
-            src={character?.avatar || '/resource/avatars/preset-01.jpg'}
+            src={character?.avatar || '/hiphone/resource/avatars/preset-01.jpg'}
             alt=""
             className={avatarClassName}
             style={{ boxShadow: '0 0 0 2px rgba(255,255,255,0.78)' }}

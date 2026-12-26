@@ -12,7 +12,7 @@ import { useToastStore } from '@/system';
 import { Avatar } from '../components/Avatar';
 import { T } from '../theme';
 
-const CHAR_FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+const CHAR_FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 interface ConvOption {
   id: string;

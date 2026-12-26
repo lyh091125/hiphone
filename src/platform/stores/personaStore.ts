@@ -29,7 +29,7 @@ function genId() {
 const DEFAULT_PERSONA: Persona = {
   id: 'default',
   name: '小星星',
-  avatar: '/resource/avatars/cute.png',
+  avatar: '/hiphone/resource/avatars/cute.png',
   description: '',
   isDefault: true,
 };

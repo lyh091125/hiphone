@@ -9,7 +9,7 @@ import { Avatar } from '../components/Avatar';
 import { MomentCard } from '../components/MomentCard';
 import { T, springs } from '../theme';
 
-const FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+const FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 const DEFAULT_SIGNATURE = '还没有个性签名';
 
 export function IdolProfile() {

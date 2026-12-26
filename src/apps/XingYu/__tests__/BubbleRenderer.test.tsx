@@ -37,7 +37,7 @@ describe('BubbleRenderer', () => {
 
     const bubble = screen.getByTestId('xy-text-bubble');
     expect(bubble).toHaveAttribute('data-bubble-skin', LOCAL_PAPER_BUBBLE_SKIN_ID);
-    expect(bubble.getAttribute('style')).toContain('/resource/bubbles/local-paper.svg');
+    expect(bubble.getAttribute('style')).toContain('/hiphone/resource/bubbles/local-paper.svg');
     expect(bubble).toHaveStyle({ color: '#4b3525' });
   });
 

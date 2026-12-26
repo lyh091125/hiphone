@@ -23,7 +23,7 @@ beforeEach(() => {
       {
         id: 'char-001',
         name: '星羽',
-        avatar: '/resource/avatars/preset-01.jpg',
+        avatar: '/hiphone/resource/avatars/preset-01.jpg',
         description: '',
         personality: '',
         scenario: '',

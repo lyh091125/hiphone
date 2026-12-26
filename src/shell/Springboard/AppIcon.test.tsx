@@ -7,14 +7,14 @@ import type { AppInfo } from './apps.data';
 const settingsApp: AppInfo = {
   id: 'settings',
   name: '设置',
-  icon: '/resource/icons/ios-system/settings.jpg',
+  icon: '/hiphone/resource/icons/ios-system/settings.jpg',
   page: 0,
 };
 
 const otherApp: AppInfo = {
   id: 'alipay',
   name: '支付宝',
-  icon: '/resource/icons/popular-cn/alipay.jpg',
+  icon: '/hiphone/resource/icons/popular-cn/alipay.jpg',
   page: 1,
 };
 

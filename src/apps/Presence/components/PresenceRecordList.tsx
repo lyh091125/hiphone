@@ -92,7 +92,7 @@ export function PresenceRecordList({
             <div className="absolute inset-x-0 bottom-0 p-4 text-white">
               <div className="flex items-center gap-2">
                 <img
-                  src={character?.avatar || '/resource/avatars/preset-01.jpg'}
+                  src={character?.avatar || '/hiphone/resource/avatars/preset-01.jpg'}
                   alt=""
                   className="h-7 w-7 rounded-full object-cover"
                   style={{ boxShadow: '0 0 0 1.5px rgba(255,255,255,0.72)' }}

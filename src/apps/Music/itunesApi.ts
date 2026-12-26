@@ -10,7 +10,7 @@ import type { Song, Album, LrcLine } from './data';
 // In dev (Vite), Pages Functions don't exist, so use deployed Pages URL.
 // In production, use same-origin relative path.
 const PAGES_ORIGIN = 'https://hiphone-wanqilin.pages.dev';
-const API_BASE = import.meta.env.DEV ? `${PAGES_ORIGIN}/api` : '/api';
+const API_BASE = import.meta.env.DEV ? `${PAGES_ORIGIN}/api` : '/hiphone/api';
 const METING_BASE = 'https://api.injahow.cn/meting';
 
 // Popular NetEase playlist IDs for featured & fallback search

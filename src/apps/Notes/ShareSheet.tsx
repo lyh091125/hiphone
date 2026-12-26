@@ -11,7 +11,7 @@ import { useToastStore } from '@/system';
 import { Avatar } from '@/apps/XingYu/components/Avatar';
 import { stripHtml } from './richTextUtils';
 
-const CHAR_FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+const CHAR_FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 interface ShareSheetProps {
   noteId: string;

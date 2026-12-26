@@ -52,10 +52,10 @@ function genId() {
 }
 
 const PRESET_AVATARS = [
-  '/resource/avatars/preset-01.jpg',
-  '/resource/avatars/preset-02.jpg',
-  '/resource/avatars/preset-03.jpg',
-  '/resource/avatars/preset-04.jpg',
+  '/hiphone/resource/avatars/preset-01.jpg',
+  '/hiphone/resource/avatars/preset-02.jpg',
+  '/hiphone/resource/avatars/preset-03.jpg',
+  '/hiphone/resource/avatars/preset-04.jpg',
 ];
 let avatarIdx = 0;
 function nextDefaultAvatar() {

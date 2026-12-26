@@ -2,8 +2,8 @@ import { useMemo, useState } from 'react';
 import { Loader2, Send } from 'lucide-react';
 import type { GomokuAiStatus, GomokuMessage } from './gomokuStore';
 
-const FALLBACK_USER_AVATAR = '/resource/avatars/cute.png';
-const FALLBACK_AI_AVATAR = '/resource/avatars/preset-01.jpg';
+const FALLBACK_USER_AVATAR = '/hiphone/resource/avatars/cute.png';
+const FALLBACK_AI_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 export function GomokuChatPanel({
   messages,

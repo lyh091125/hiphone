@@ -488,7 +488,7 @@ export const BUILTIN_BUBBLE_SKINS: BubbleSkin[] = [
     },
     mine: {
       background:
-        'linear-gradient(180deg, rgba(255,255,255,0.86), rgba(255, 253, 247, 0.94)), url("/resource/bubbles/local-paper.svg")',
+        'linear-gradient(180deg, rgba(255,255,255,0.86), rgba(255, 253, 247, 0.94)), url("/hiphone/resource/bubbles/local-paper.svg")',
       color: '#4b3525',
       border: '1px solid rgba(155, 107, 63, 0.2)',
       borderRadius: 18,
@@ -499,7 +499,7 @@ export const BUILTIN_BUBBLE_SKINS: BubbleSkin[] = [
     },
     other: {
       background:
-        'linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.96)), url("/resource/bubbles/local-paper.svg")',
+        'linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.96)), url("/hiphone/resource/bubbles/local-paper.svg")',
       color: '#3d352c',
       border: '1px solid rgba(120, 90, 48, 0.1)',
       borderRadius: 18,

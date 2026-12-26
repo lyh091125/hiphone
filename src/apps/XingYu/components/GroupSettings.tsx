@@ -8,7 +8,7 @@ import { Avatar } from './Avatar';
 import { T, springs } from '../theme';
 import type { Conversation } from '../data';
 
-const CHAR_FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+const CHAR_FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 interface Props {
   conv: Conversation;

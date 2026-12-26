@@ -24,7 +24,7 @@ function makeCharacter(id: string, name: string) {
   return {
     id,
     name,
-    avatar: '/resource/avatars/preset-02.jpg',
+    avatar: '/hiphone/resource/avatars/preset-02.jpg',
     description: '认真下棋',
     personality: '',
     scenario: '',
@@ -50,7 +50,7 @@ beforeEach(() => {
       nickname: '小星星',
       bio: '',
       accentColor: '#007AFF',
-      avatarUrl: '/resource/avatars/cute.png',
+      avatarUrl: '/hiphone/resource/avatars/cute.png',
       coverUrl: '',
     },
   });

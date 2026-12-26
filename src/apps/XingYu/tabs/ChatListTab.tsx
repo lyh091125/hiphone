@@ -24,7 +24,7 @@ const VELOCITY_SNAP_THRESHOLD = 500;
 /** 拖拽后点击抑制时长 (ms) — 确保松手后一段时间内的 click 被吞掉 */
 const TAP_SUPPRESS_MS = 280;
 /** Character 对话头像兜底 */
-const CHAR_FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+const CHAR_FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 /** 消息搜索分页尺寸 */
 const SEARCH_PAGE_SIZE = 20;
 

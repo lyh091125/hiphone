@@ -4,7 +4,7 @@ import { useCharacterStore } from '@/platform/stores/characterStore';
 import { Avatar } from './Avatar';
 import { T } from '../theme';
 
-const CHAR_FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+const CHAR_FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 interface Props {
   memberIds: string[];

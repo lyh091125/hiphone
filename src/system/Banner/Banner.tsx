@@ -7,7 +7,7 @@ import { useAppRuntimeStore } from '@/platform/stores/appRuntimeStore';
 import { useBannerStore } from './bannerStore';
 
 const APP_ICON_FALLBACK =
-  '/resource/icons/ios-system/tips.jpg';
+  '/hiphone/resource/icons/ios-system/tips.jpg';
 
 /**
  * iOS-style banner notification.

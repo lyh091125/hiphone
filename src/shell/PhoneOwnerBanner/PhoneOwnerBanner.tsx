@@ -3,7 +3,7 @@ import { usePhoneOwnerStore } from '@/platform/stores/phoneOwnerStore';
 import { useCharacterStore } from '@/platform/stores/characterStore';
 import { useAppRuntimeStore } from '@/platform/stores/appRuntimeStore';
 
-const CHAR_FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+const CHAR_FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 /**
  * Persistent indicator shown when viewing another entity's phone.

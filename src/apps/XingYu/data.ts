@@ -212,23 +212,23 @@ export function formatLocationText(location: LocationPayload): string {
 }
 
 /**
- * 本地托管的真人头像（JPG，放在 public/resource/avatars/）。
+ * 本地托管的真人头像（JPG，放在 public/hiphone/resource/avatars/）。
  * 原因：外部图床（pravatar.cc 等）在中国大陆经常加载不出来；SVG 字母兜底效果不真实。
  * 实际文件在构建时随 dist 一起部署，由 Cloudflare Pages 从自有域名供图。
  */
 const AVATAR = {
-  xingchen: '/resource/avatars/idol-xingchen.jpg',
-  zhixia: '/resource/avatars/idol-zhixia.jpg',
-  mobai: '/resource/avatars/idol-mobai.jpg',
-  sho: '/resource/avatars/idol-sho.jpg',
-  qingqing: '/resource/avatars/idol-qingqing.jpg',
-  starlight: '/resource/avatars/idol-starlight.jpg',
-  sweet: '/resource/avatars/idol-sweet.jpg',
-  me: '/resource/avatars/me.jpg',
-  preset01: '/resource/avatars/preset-01.jpg',
-  preset02: '/resource/avatars/preset-02.jpg',
-  preset03: '/resource/avatars/preset-03.jpg',
-  preset04: '/resource/avatars/preset-04.jpg',
+  xingchen: '/hiphone/resource/avatars/idol-xingchen.jpg',
+  zhixia: '/hiphone/resource/avatars/idol-zhixia.jpg',
+  mobai: '/hiphone/resource/avatars/idol-mobai.jpg',
+  sho: '/hiphone/resource/avatars/idol-sho.jpg',
+  qingqing: '/hiphone/resource/avatars/idol-qingqing.jpg',
+  starlight: '/hiphone/resource/avatars/idol-starlight.jpg',
+  sweet: '/hiphone/resource/avatars/idol-sweet.jpg',
+  me: '/hiphone/resource/avatars/me.jpg',
+  preset01: '/hiphone/resource/avatars/preset-01.jpg',
+  preset02: '/hiphone/resource/avatars/preset-02.jpg',
+  preset03: '/hiphone/resource/avatars/preset-03.jpg',
+  preset04: '/hiphone/resource/avatars/preset-04.jpg',
 } as const;
 
 /** 本地 SVG 纯色封面（data URI），用于封面默认值和加载失败回退 */

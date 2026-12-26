@@ -27,7 +27,7 @@ import { Check } from 'lucide-react';
 import { useBubbleSkinStore } from '../bubbleSkinStore';
 
 /** Character 对话头像兜底路径,和 ContactsTab 保持一致 */
-const CHAR_FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+const CHAR_FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 /** ChatDetail 里用到的"聊天对象" shape,同时兼容 mock idol 和 CCV2 character */
 interface ChatPeer {
@@ -1403,7 +1403,7 @@ const MsgBubble = memo(function MsgBubble({
                   </div>
                 </div>
                 <img
-                  src="/resource/icons/ios-system/notes.jpg"
+                  src="/hiphone/resource/icons/ios-system/notes.jpg"
                   alt="备忘录"
                   style={{
                     width: 24,
@@ -1481,7 +1481,7 @@ const MsgBubble = memo(function MsgBubble({
                   </div>
                 </div>
                 <img
-                  src="/resource/icons/ios-system/music.jpg"
+                  src="/hiphone/resource/icons/ios-system/music.jpg"
                   alt="Music"
                   style={{
                     width: 24,

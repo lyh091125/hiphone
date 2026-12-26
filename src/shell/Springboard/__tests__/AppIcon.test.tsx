@@ -62,7 +62,7 @@ describe('AppIcon', () => {
         app={{
           id: 'settings',
           name: '设置',
-          icon: '/resource/icons/ios-system/settings.jpg',
+          icon: '/hiphone/resource/icons/ios-system/settings.jpg',
           page: 0,
         }}
         onOpen={noop}

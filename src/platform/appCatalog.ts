@@ -11,8 +11,8 @@ export interface AppInfo {
   isDock?: boolean;
 }
 
-const SYSTEM_ICON_BASE = '/resource/icons/ios-system';
-const CN_ICON_BASE = '/resource/icons/popular-cn';
+const SYSTEM_ICON_BASE = '/hiphone/resource/icons/ios-system';
+const CN_ICON_BASE = '/hiphone/resource/icons/popular-cn';
 
 export const DEFAULT_USER_APP_ICON = `${SYSTEM_ICON_BASE}/tips.jpg`;
 

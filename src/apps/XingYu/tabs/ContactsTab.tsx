@@ -9,8 +9,8 @@ import { useXYData } from '../xingYuDataStore';
 import { Avatar } from '../components/Avatar';
 import { T, springs } from '../theme';
 
-/** 角色 avatar 为空时的兜底图,来自 public/resource/avatars/ */
-const FALLBACK_AVATAR = '/resource/avatars/preset-01.jpg';
+/** 角色 avatar 为空时的兜底图,来自 public/hiphone/resource/avatars/ */
+const FALLBACK_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 export function ContactsTab() {
   const openChat = useXYNav((s) => s.openChat);

@@ -31,8 +31,8 @@ import { registerGomokuAi } from './gomokuRegister';
 
 registerGomokuAi();
 
-const FALLBACK_USER_AVATAR = '/resource/avatars/cute.png';
-const FALLBACK_AI_AVATAR = '/resource/avatars/preset-01.jpg';
+const FALLBACK_USER_AVATAR = '/hiphone/resource/avatars/cute.png';
+const FALLBACK_AI_AVATAR = '/hiphone/resource/avatars/preset-01.jpg';
 
 export function GomokuApp() {
   const characters = useCharacterStore((s) => s.characters);
